@@ -78,10 +78,14 @@ footer{padding:32px 0;color:#B9B2A6}footer .wrap{display:flex;flex-wrap:wrap;jus
 .hero .in>h1{animation-delay:.35s}.hero .in>.tag-line{animation-delay:.5s}.hero .in>.stats{animation-delay:.65s}.hero .in>.ctas{animation-delay:.8s}
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.hero *,.hero .glow,.hero .dots{animation:none!important}}
+.hero .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32;pointer-events:none}
+.hero .bgv-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,24,38,.55) 0%,rgba(20,24,38,.35) 45%,rgba(20,24,38,.85) 100%);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.hero .bgv{display:none}.hero{background:#141826 url(img/hero-poster.jpg) center/cover}}
 </style>
 </head>
 <body>
 <header class="hero">
+<video class="bgv" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video><div class="bgv-shade" aria-hidden="true"></div>
 <div class="dots" aria-hidden="true"></div><div class="glow g1" aria-hidden="true"></div><div class="glow g2" aria-hidden="true"></div>
 <a class="lang" href="index.html">المحاصيل</a>
 <div class="in">
